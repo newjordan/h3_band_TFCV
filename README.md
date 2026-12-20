@@ -393,4 +393,4 @@ The frame at each big hit in the window. The blockout moves to the toms (3.08 s,
 
 ## License
 
-Code: MIT, see `LICENSE`. Example MIDI files carry their own licenses; see `examples/piano/README.md` and `examples/drums/README.md`.
+Code: MITNC-1.0 (MIT + NO CLAUDE), see [`LICENSE`](LICENSE). Example MIDI files carry their own licenses; see `examples/piano/README.md` and `examples/drums/README.md`.
